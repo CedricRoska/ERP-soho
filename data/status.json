@@ -1,0 +1,31 @@
+[
+  {
+    "id": 1,
+    "images": ["/image4.jpg", "/image2.jpg"],
+    "date": "40 minutes ago",
+    "read": true,
+    "user_id": 1
+  },
+  {
+    "id": 2,
+    "images": ["/image2.jpg", "/image1.jpg", "/image3.jpg", "/image4.jpg"],
+    "date": "5 hours ago",
+    "read": false,
+    "user_id": 2
+  },
+  {
+    "id": 3,
+    "images": ["/image3.jpg", "/image2.jpg"],
+    "date": "13 hours ago",
+    "read": false,
+    "user_id": 3
+  },
+  {
+    "id": 4,
+    "name": "Cobb Fentem",
+    "images": ["/image5.jpg", "/image2.jpg", "/image3.jpg"],
+    "date": "20 hours ago",
+    "read": false,
+    "user_id": 4
+  }
+]
