@@ -70,7 +70,7 @@
         "id": 9,
         "type": "video",
         "data": {
-          "cover": "/image5.jpg",
+          "cover": "/images/image5.jpg",
           "duration": "2:42"
         },
         "read": false,
@@ -100,7 +100,7 @@
         "id": 13,
         "type": "video",
         "data": {
-          "cover": "/image4.jpg",
+          "cover": "/images/image4.jpg",
           "duration": "5:42"
         },
         "read": false,
@@ -111,11 +111,11 @@
         "type": "image",
         "data": {
           "images": [
-            "/image1.jpg",
-            "/image2.jpg",
-            "/image3.jpg",
-            "/image4.jpg",
-            "/image5.jpg"
+            "/images/image1.jpg",
+            "/images/image2.jpg",
+            "/images/image3.jpg",
+            "/images/image4.jpg",
+            "/images/image5.jpg"
           ]
         },
         "read": false,
@@ -126,7 +126,7 @@
     "medias": [
       {
         "type": "image",
-        "path": "/image1.jpg"
+        "path": "/images/image1.jpg"
       },
       {
         "type": "pdf",
@@ -174,7 +174,7 @@
         "id": 4,
         "type": "image",
         "data": {
-          "images": ["/image4.jpg", "/image3.jpg"]
+          "images": ["/images/image4.jpg", "/images/image3.jpg"]
         },
         "read": false,
         "own_message": true
@@ -209,7 +209,7 @@
         "id": 1,
         "type": "image",
         "data": {
-          "images": ["/image4.jpg", "/image3.jpg"]
+          "images": ["/images/image4.jpg", "/images/image3.jpg"]
         },
         "read": true,
         "own_message": true
@@ -312,7 +312,7 @@
         "id": 4,
         "type": "image",
         "data": {
-          "images": ["/image4.jpg", "/image3.jpg"]
+          "images": ["/images/image4.jpg", "/images/image3.jpg"]
         },
         "read": false,
         "own_message": true
@@ -330,7 +330,7 @@
         "id": 1,
         "type": "image",
         "data": {
-          "images": ["/image4.jpg", "/image3.jpg"]
+          "images": ["/images/image4.jpg", "/images/image3.jpg"]
         },
         "read": true,
         "own_message": true
@@ -369,7 +369,7 @@
         "id": 4,
         "type": "image",
         "data": {
-          "images": ["/image4.jpg", "/image3.jpg"]
+          "images": ["/images/image4.jpg", "/images/image3.jpg"]
         },
         "read": false,
         "own_message": true
@@ -408,7 +408,7 @@
         "id": 4,
         "type": "image",
         "data": {
-          "images": ["/image4.jpg", "/image3.jpg"]
+          "images": ["/images/image4.jpg", "/images/image3.jpg"]
         },
         "read": true,
         "own_message": true
@@ -447,7 +447,7 @@
         "id": 4,
         "type": "image",
         "data": {
-          "images": ["/image4.jpg", "/image3.jpg"]
+          "images": ["/images/image4.jpg", "/images/image3.jpg"]
         },
         "read": true,
         "own_message": true

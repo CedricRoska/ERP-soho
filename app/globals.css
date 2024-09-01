@@ -56,6 +56,22 @@
   body {
     @apply bg-muted text-foreground;
   }
+
+  article.doc p {
+    @apply mb-4;
+  }
+
+  article.doc h2 {
+    @apply mb-4 mt-10 text-xl font-semibold;
+  }
+
+  article.doc code {
+    @apply rounded-lg bg-muted border px-2 text-red-700;
+  }
+
+  article.doc pre code {
+    @apply rounded-lg bg-muted border px-4 py-3 w-full block my-4;
+  }
 }
 
 .swiper {
