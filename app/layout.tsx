@@ -6,9 +6,9 @@ import Providers from "@/components/providers";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "SohoPro - React Chat App Template (Next.js)",
+  title: "Soho - Chat App Template",
   description:
-    "SohoPro lets you create chat or discussion environments. You can meet other people.",
+    "Soho is a Next.js template developed with Shadcn that lets you build chat or discussion applications.",
 };
 
 export default function RootLayout({
